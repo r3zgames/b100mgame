@@ -1,0 +1,100 @@
+{
+ "ambient/sea": {
+  "hash": "18223b3ed064",
+  "size": 5855076,
+  "stems": [
+   "bass",
+   "drums",
+   "pads"
+  ]
+ },
+ "ambient/stage1": {
+  "hash": "f59ec0e6c6f3",
+  "size": 5854928,
+  "stems": [
+   "bass",
+   "drums",
+   "pads"
+  ]
+ },
+ "house/boot": {
+  "hash": "2880e6a3dccf",
+  "size": 5782700,
+  "stems": [
+   "bass",
+   "drums",
+   "pads"
+  ]
+ },
+ "house/sea": {
+  "hash": "29546aab4340",
+  "size": 5836484,
+  "stems": [
+   "bass",
+   "drums",
+   "pads"
+  ]
+ },
+ "house/stage1": {
+  "hash": "b3eb20fb64f6",
+  "size": 4223956,
+  "stems": [
+   "bass",
+   "drums"
+  ]
+ },
+ "liquid/core": {
+  "hash": "823f98e29177",
+  "size": 4816132,
+  "stems": [
+   "bass",
+   "drums",
+   "pads"
+  ]
+ },
+ "liquid/stage1": {
+  "hash": "5b9df9a7ed7d",
+  "size": 5863824,
+  "stems": [
+   "bass",
+   "drums",
+   "pads"
+  ]
+ },
+ "synthwave/firewall": {
+  "hash": "3465a6c6c1cf",
+  "size": 6272064,
+  "stems": [
+   "bass",
+   "drums",
+   "pads"
+  ]
+ },
+ "synthwave/stage1": {
+  "hash": "f8d26004e38b",
+  "size": 6679548,
+  "stems": [
+   "bass",
+   "drums",
+   "pads"
+  ]
+ },
+ "techno/core": {
+  "hash": "2043032579c4",
+  "size": 6261092,
+  "stems": [
+   "bass",
+   "drums",
+   "pads"
+  ]
+ },
+ "techno/stage1": {
+  "hash": "859f0c6d58f9",
+  "size": 5978992,
+  "stems": [
+   "bass",
+   "drums",
+   "pads"
+  ]
+ }
+}
