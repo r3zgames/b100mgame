@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; script-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>B100M: nothing grows here</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#05060c">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="/index.icon.png">
+<style>
+@font-face { font-family: "Urbanist"; src: url("/stats/urbanist.woff2") format("woff2"); font-weight: 300 800; font-display: swap; }
+:root {
+  --bg: #05060c; --bg2: #0a0918; --ink: #fff; --text: #e0ebff; --rest: rgba(224, 235, 255, .72); --dim: #a3aed0; --faint: #6c7699;
+  --leaf: #59ffbf; --card: rgba(255, 255, 255, .03); --cardb: rgba(255, 255, 255, .06);
+  font-size: clamp(16px, calc(.37vw + 11.6px), 21px);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { background: var(--bg); color: var(--text); -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; min-height: 100vh; overflow-x: hidden; display: flex; flex-direction: column;
+  font-family: "Urbanist", system-ui, sans-serif; font-weight: 500; line-height: 1.45; letter-spacing: .01em;
+  background:
+    radial-gradient(60rem 36rem at 14% -10%, rgba(40, 70, 90, .35), transparent 62%),
+    radial-gradient(50rem 30rem at 92% 0%, rgba(30, 50, 100, .3), transparent 60%),
+    linear-gradient(180deg, transparent 70%, rgba(20, 70, 50, .22)),
+    var(--bg);
+  background-attachment: fixed;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+a { color: inherit; }
+:focus-visible { outline: none; box-shadow: 0 0 0 .15rem rgba(89, 255, 191, .18), 0 0 1.2rem .3rem rgba(89, 255, 191, .28); border-radius: .8rem; }
+.wrap { width: min(34rem, 100% - 2rem - env(safe-area-inset-left) - env(safe-area-inset-right)); margin: 0 auto; }
+.top { text-align: center; padding: calc(1.2rem + env(safe-area-inset-top)) 0 0; }
+.brand { display: inline-block; font-size: .9rem; font-weight: 700; letter-spacing: .3em; color: var(--rest); padding: .4rem .8rem; text-decoration: none; }
+main { flex: 1; display: flex; align-items: center; padding: 3rem 0; }
+.lab { font-size: .9rem; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; color: var(--leaf); margin: 0 0 .8rem; }
+h1 { font-size: clamp(2rem, 6vw, 2.8rem); font-weight: 300; line-height: 1.1; color: var(--ink); margin: 0 0 1rem; }
+h1 b { font-weight: 700; }
+p { margin: 0 0 1rem; color: var(--rest); }
+.demo { margin-top: 1.5rem; font-size: .9rem; }
+.demo a { color: var(--leaf); text-decoration: none; font-weight: 600; }
+footer { text-align: center; font-size: .9rem; color: var(--faint); padding: 1.5rem 0 2rem; }
+footer a { color: var(--dim); text-decoration: none; }
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="/">B100M</a></header>
+<main>
+  <div class="wrap">
+    <p class="lab">Page not found</p>
+    <h1>Nothing grows <b>here.</b></h1>
+    <p>This page has moved or never took root.</p>
+    <p class="demo"><a href="/">Play the B100M demo</a></p>
+  </div>
+</main>
+<footer>© 2026 <a href="https://r3zgames.com/">R3Z Games LLC</a> · an indie studio in Woodinville, WA</footer>
+</body>
+</html>
