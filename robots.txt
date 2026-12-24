@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /ops/
+Disallow: /beta/
+Disallow: /launch/invite/
+
+Sitemap: https://b100mgame.com/sitemap.xml
